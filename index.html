@@ -1,0 +1,408 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#0b1020" />
+  <title>Alok Upadhyay — Software Architect | Mobile, AI & Security R&amp;D</title>
+  <meta name="description" content="Alok Upadhyay is a software architect focused on production mobile platforms, AI and RAG engineering, and evidence-driven mobile security research. 16+ years of engineering experience." />
+  <meta property="og:title" content="Alok Upadhyay — Software Architect" />
+  <meta property="og:description" content="Production mobile engineering, independent products, applied AI and mobile security R&amp;D." />
+  <meta property="og:type" content="website" />
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f7f8fb;
+      --surface: #ffffff;
+      --surface-soft: #f0f3f8;
+      --text: #182230;
+      --muted: #5d6979;
+      --border: #dfe5ed;
+      --accent: #245edb;
+      --accent-soft: #eaf0ff;
+      --green: #18794e;
+      --green-soft: #e8f6ef;
+      --shadow: 0 12px 32px rgba(24, 34, 48, .06);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b1020;
+        --surface: #111a2b;
+        --surface-soft: #172236;
+        --text: #edf2fa;
+        --muted: #a2aec0;
+        --border: #26354b;
+        --accent: #83aaff;
+        --accent-soft: #182b50;
+        --green: #7bd6a5;
+        --green-soft: #142d27;
+        --shadow: 0 12px 32px rgba(0, 0, 0, .18);
+      }
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    main {
+      width: min(100% - 40px, 980px);
+      margin: 0 auto;
+      padding: 64px 0 56px;
+    }
+    .eyebrow {
+      margin: 0 0 12px;
+      color: var(--accent);
+      font-size: .76rem;
+      font-weight: 750;
+      letter-spacing: .13em;
+      text-transform: uppercase;
+    }
+    header {
+      padding: 0 0 34px;
+      border-bottom: 1px solid var(--border);
+    }
+    h1 {
+      margin: 0;
+      font-size: clamp(2.25rem, 6vw, 3.65rem);
+      line-height: 1.08;
+      letter-spacing: -.055em;
+    }
+    .headline {
+      margin: 14px 0 16px;
+      color: var(--muted);
+      font-size: clamp(1.05rem, 2.2vw, 1.25rem);
+      font-weight: 600;
+      letter-spacing: -.015em;
+    }
+    .intro {
+      max-width: 790px;
+      margin: 0;
+      font-size: 1.04rem;
+      color: var(--muted);
+    }
+    .intro strong { color: var(--text); font-weight: 650; }
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 18px;
+      margin-top: 23px;
+      font-size: .93rem;
+      font-weight: 600;
+    }
+    .links a { display: inline-flex; align-items: center; gap: 7px; }
+    section { margin-top: 48px; }
+    .section-heading {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 18px;
+    }
+    h2 {
+      margin: 0;
+      font-size: 1.38rem;
+      letter-spacing: -.025em;
+    }
+    .section-note {
+      margin: 0;
+      color: var(--muted);
+      font-size: .86rem;
+    }
+    .impact-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+    }
+    .impact-card, .card, .experience-item, .capability-card {
+      border: 1px solid var(--border);
+      border-radius: 15px;
+      background: var(--surface);
+      box-shadow: var(--shadow);
+    }
+    .impact-card { padding: 19px 20px; }
+    .impact-value {
+      display: block;
+      font-size: clamp(1.65rem, 3.5vw, 2.15rem);
+      line-height: 1.15;
+      font-weight: 780;
+      letter-spacing: -.055em;
+    }
+    .impact-label {
+      display: block;
+      margin-top: 7px;
+      color: var(--muted);
+      font-size: .88rem;
+      line-height: 1.45;
+    }
+    .impact-context {
+      margin: 12px 0 0;
+      color: var(--muted);
+      font-size: .82rem;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+    }
+    .card { padding: 21px 22px; }
+    .card h3 {
+      margin: 0 0 9px;
+      font-size: 1.12rem;
+      letter-spacing: -.02em;
+    }
+    .card p { margin: 0 0 12px; font-size: .94rem; }
+    .card p:last-child { margin-bottom: 0; }
+    .project-type {
+      display: inline-block;
+      margin-bottom: 10px !important;
+      color: var(--accent);
+      font-size: .72rem !important;
+      font-weight: 760;
+      letter-spacing: .09em;
+      text-transform: uppercase;
+    }
+    .meta {
+      padding-top: 11px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: .82rem !important;
+      line-height: 1.6;
+    }
+    .status {
+      display: inline-block;
+      margin-top: 3px;
+      padding: 4px 9px;
+      border-radius: 999px;
+      background: var(--green-soft);
+      color: var(--green);
+      font-size: .74rem;
+      font-weight: 700;
+    }
+    .status.neutral {
+      background: var(--surface-soft);
+      color: var(--muted);
+    }
+    .experience-list { display: grid; gap: 12px; }
+    .experience-item { padding: 17px 20px; }
+    .experience-item h3 { margin: 0 0 5px; font-size: 1rem; }
+    .experience-item p { margin: 0; color: var(--muted); font-size: .91rem; }
+    .capability-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+    .capability-card { padding: 17px 19px; }
+    .capability-card h3 { margin: 0 0 6px; font-size: .96rem; }
+    .capability-card p { margin: 0; color: var(--muted); font-size: .87rem; }
+    .closing {
+      margin-top: 48px;
+      padding: 24px 25px;
+      border: 1px solid var(--border);
+      border-radius: 15px;
+      background: var(--surface-soft);
+    }
+    .closing h2 { margin-bottom: 8px; }
+    .closing p { margin: 0; color: var(--muted); }
+    footer {
+      margin-top: 42px;
+      padding-top: 19px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: .83rem;
+    }
+    @media (max-width: 680px) {
+      main { width: min(100% - 30px, 980px); padding-top: 42px; }
+      .impact-grid { grid-template-columns: 1fr; }
+      .grid, .capability-grid { grid-template-columns: 1fr; }
+      .section-heading { display: block; }
+      .section-note { margin-top: 5px; }
+      .card { padding: 19px; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="eyebrow">Software architecture · Product engineering · Applied R&amp;D</p>
+      <h1>Alok Upadhyay</h1>
+      <p class="headline">Software Architect &amp; Engineering Leader · Mobile Systems · AI &amp; Security R&amp;D</p>
+      <p class="intro">
+        I build and evolve <strong>production mobile products and platforms</strong>, from native iOS and Android
+        through React Native and cross-platform architectures. Across 16+ years in software engineering, my work
+        has spanned hands-on architecture, technical leadership, backend systems, and product delivery. More
+        recently, I have been building with <strong>RAG, vector retrieval, local AI workflows, and evidence-driven
+        mobile security research</strong>—with an individual-contributor mindset and an architect's view of the whole system.
+      </p>
+      <nav class="links" aria-label="Contact and profile links">
+        <a href="https://github.com/alok1upadhyay" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        <a href="mailto:maddy.lucky4u@gmail.com">Email</a>
+        <a href="tel:+917838552946">+91 78385 52946</a>
+      </nav>
+    </header>
+
+    <section aria-labelledby="impact-heading">
+      <div class="section-heading">
+        <h2 id="impact-heading">Production impact</h2>
+        <p class="section-note">Selected mobile applications I helped deliver with engineering teams.</p>
+      </div>
+      <div class="impact-grid">
+        <article class="impact-card">
+          <span class="impact-value">10M+</span>
+          <span class="impact-label">Downloads · U.S. Bank mobile application</span>
+        </article>
+        <article class="impact-card">
+          <span class="impact-value">5M+</span>
+          <span class="impact-label">Downloads · JetBlue mobile application</span>
+        </article>
+        <article class="impact-card">
+          <span class="impact-value">100K+</span>
+          <span class="impact-label">Downloads · Abu Dhabi Distribution Company (ADDC) application</span>
+        </article>
+      </div>
+      <p class="impact-context">These are application-level reach figures, not individual attribution. My contributions were as part of the engineering and delivery teams.</p>
+    </section>
+
+    <section aria-labelledby="projects-heading">
+      <div class="section-heading">
+        <h2 id="projects-heading">Products &amp; current R&amp;D</h2>
+        <p class="section-note">Independent products, applied AI engineering, and security research.</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <p class="project-type">Independent product · Freemium · Proprietary</p>
+          <h3>TestLoop</h3>
+          <p>
+            Created a freemium community platform that helps Android developers coordinate Google Play
+            closed testing. It organizes reciprocal testing through tester discovery, assignments, credits,
+            and progress tracking—turning a fragmented process into a managed community workflow.
+          </p>
+          <p class="meta">
+            Next.js · React · TypeScript · Supabase · Razorpay · Vercel<br />
+            Product activity: 138 testers · 62 developers · 268 assignments · 55 live apps
+          </p>
+        </article>
+
+        <article class="card">
+          <p class="project-type">Independent product · Published Android app</p>
+          <h3>PromptCraft: AI Prompts</h3>
+          <p>
+            Created and published an Android app that brings text, image, and video generation workflows
+            together. The product explores practical multimodal generative-AI experiences through prompt-led
+            creation and integrations with Google's generative AI ecosystem.
+          </p>
+          <p class="meta">
+            React Native · TypeScript · Firebase · Gemini · Imagen · Veo<br />
+            500+ Google Play downloads
+          </p>
+        </article>
+
+        <article class="card">
+          <p class="project-type">Applied AI · RAG engineering prototype</p>
+          <h3>R&amp;D Evidence Workspace</h3>
+          <p>
+            Building an API-first evidence retrieval workspace for research documents and technical knowledge.
+            The pipeline covers document ingestion, token-aware overlapping chunking, embedding generation,
+            vector storage, and semantic retrieval—with an emphasis on traceable, useful evidence retrieval.
+          </p>
+          <p class="meta">
+            Python · FastAPI · Async SQLAlchemy · PostgreSQL · pgvector ·<br />
+            Hugging Face · BAAI/bge-small-en-v1.5
+          </p>
+          <span class="status neutral">Engineering R&amp;D</span>
+        </article>
+
+        <article class="card">
+          <p class="project-type">Private R&amp;D · Local-first security platform</p>
+          <h3>Mobile Security Research Lab</h3>
+          <p>
+            Engineering a controlled research platform for authorized Android and iOS application security
+            assessments. Its foundations include signed engagement scopes, per-operation authorization,
+            content-addressed artifact snapshots, execution controls, evidence provenance, local-model
+            investigation, and deterministic adjudication.
+          </p>
+          <p class="meta">
+            Android · iOS · Python · Local LLMs · Static analysis ·
+            OWASP MASVS / MASTG · Evidence-driven assessment
+          </p>
+          <span class="status">Security foundations implemented</span>
+          <p class="meta">The automated security-control suite has been exercised with synthetic fixtures. The first authorized real-APK pilot is a separate validation milestone.</p>
+        </article>
+      </div>
+    </section>
+
+    <section aria-labelledby="experience-heading">
+      <div class="section-heading">
+        <h2 id="experience-heading">Selected production experience</h2>
+        <p class="section-note">A few examples of the environments and teams I've contributed to.</p>
+      </div>
+      <div class="experience-list">
+        <article class="experience-item">
+          <h3>Publicis Sapient · Track Lead</h3>
+          <p>Led an eight-engineer React Native and iOS delivery track for U.S. Bank and Abu Dhabi Distribution Company (ADDC), contributing to large-scale consumer and utility mobile applications.</p>
+        </article>
+        <article class="experience-item">
+          <h3>RJT Compuquest · Senior Software Engineer</h3>
+          <p>Contributed to the native iOS JetBlue application and delivered additional products using React Native and Flutter.</p>
+        </article>
+        <article class="experience-item">
+          <h3>Energy management platform · Systems engineering</h3>
+          <p>Worked across Go APIs, React reporting experiences, and React Native mobile applications, including platform modernization, New Architecture and Hermes upgrades, and mobile security hardening.</p>
+        </article>
+        <article class="experience-item">
+          <h3>Technical leadership &amp; earlier product engineering</h3>
+          <p>Led mobile engineers across React Native, Flutter, and native iOS/Android; established CI/CD practices and delivered enterprise, BLE-connected, and mobile commerce applications.</p>
+        </article>
+      </div>
+    </section>
+
+    <section aria-labelledby="capabilities-heading">
+      <div class="section-heading">
+        <h2 id="capabilities-heading">Engineering focus</h2>
+        <p class="section-note">The areas where architecture and hands-on implementation meet.</p>
+      </div>
+      <div class="capability-grid">
+        <article class="capability-card">
+          <h3>Mobile platforms</h3>
+          <p>Native iOS and Android, React Native, Flutter, Kotlin Multiplatform, SwiftUI, UIKit, Jetpack Compose, BLE, and mobile application architecture.</p>
+        </article>
+        <article class="capability-card">
+          <h3>Backend &amp; platform engineering</h3>
+          <p>Go, Python, FastAPI, Node.js, React, Next.js, PostgreSQL, REST APIs, system integration, CI/CD, and production reliability.</p>
+        </article>
+        <article class="capability-card">
+          <h3>Applied AI &amp; retrieval</h3>
+          <p>RAG pipelines, embeddings, token-aware chunking, vector search, pgvector, semantic retrieval, multimodal AI, and local-model workflows.</p>
+        </article>
+        <article class="capability-card">
+          <h3>Mobile security &amp; quality</h3>
+          <p>OWASP MASVS and MASTG, secure mobile architecture, artifact integrity, authorization boundaries, evidence provenance, and reproducible security assessment workflows.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="closing" aria-labelledby="approach-heading">
+      <h2 id="approach-heading">How I work</h2>
+      <p>
+        I enjoy taking complex engineering problems from an unclear starting point to a system that can be
+        understood, tested, operated, and improved. I am comfortable setting technical direction, working
+        directly in the code, reviewing architecture, mentoring engineers, and staying accountable for the
+        quality of what reaches production.
+      </p>
+    </section>
+
+    <footer>
+      <div>MCA · Ajay Kumar Garg Engineering College (AKGEC), Ghaziabad · 2007–2010</div>
+      <div>Built with HTML and CSS · Hosted on GitHub Pages</div>
+    </footer>
+  </main>
+</body>
+</html>
